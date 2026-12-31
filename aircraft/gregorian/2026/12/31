@@ -1,0 +1,83 @@
+{
+  "arrivals": {
+    "IRM1053": {
+      "flight_number": "IRM1053",
+      "registration": "EP-MJD",
+      "type": null,
+      "icao24": "733544",
+      "tracked_from": null,
+      "tracked_to": null,
+      "sources": [
+        "board THR"
+      ]
+    },
+    "PRS4466": {
+      "flight_number": "PRS4466",
+      "registration": "EP-PRE",
+      "type": null,
+      "icao24": "734245",
+      "tracked_from": null,
+      "tracked_to": null,
+      "sources": [
+        "board THR"
+      ]
+    },
+    "IRM1051": {
+      "flight_number": "IRM1051",
+      "registration": "EP-MOR",
+      "type": null,
+      "icao24": "7335f2",
+      "tracked_from": null,
+      "tracked_to": null,
+      "sources": [
+        "board THR"
+      ]
+    },
+    "QSM1288": {
+      "flight_number": "QSM1288",
+      "registration": "EP-FQI",
+      "type": null,
+      "icao24": "731a29",
+      "tracked_from": null,
+      "tracked_to": null,
+      "sources": [
+        "board THR"
+      ]
+    }
+  },
+  "departures": {
+    "IRM1050": {
+      "flight_number": "IRM1050",
+      "registration": "EP-MJD",
+      "type": null,
+      "icao24": "733544",
+      "tracked_from": null,
+      "tracked_to": null,
+      "sources": [
+        "board THR"
+      ]
+    },
+    "QSM1289": {
+      "flight_number": "QSM1289",
+      "registration": "EP-FQI",
+      "type": null,
+      "icao24": "731a29",
+      "tracked_from": null,
+      "tracked_to": null,
+      "sources": [
+        "board THR"
+      ]
+    },
+    "PRS4467": {
+      "flight_number": "PRS4467",
+      "registration": "EP-PRE",
+      "type": null,
+      "icao24": "734245",
+      "tracked_from": null,
+      "tracked_to": null,
+      "sources": [
+        "board THR"
+      ]
+    }
+  }
+}

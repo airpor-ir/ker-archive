@@ -1,0 +1,72 @@
+{
+  "arrivals": {
+    "IRM1051": {
+      "flight_number": "IRM1051",
+      "registration": "EP-MOH",
+      "type": null,
+      "icao24": "7335e8",
+      "tracked_from": null,
+      "tracked_to": null,
+      "sources": [
+        "board THR"
+      ]
+    },
+    "ISP1806": {
+      "flight_number": "ISP1806",
+      "registration": "EP-JIB",
+      "type": null,
+      "icao24": "732922",
+      "tracked_from": null,
+      "tracked_to": null,
+      "sources": [
+        "board THR"
+      ]
+    },
+    "IRM1055": {
+      "flight_number": "IRM1055",
+      "registration": "EP-MMT",
+      "type": null,
+      "icao24": "7335b4",
+      "tracked_from": null,
+      "tracked_to": null,
+      "sources": [
+        "board THR"
+      ]
+    }
+  },
+  "departures": {
+    "IRM1054": {
+      "flight_number": "IRM1054",
+      "registration": "EP-MMT",
+      "type": null,
+      "icao24": "7335b4",
+      "tracked_from": null,
+      "tracked_to": null,
+      "sources": [
+        "board THR"
+      ]
+    },
+    "ISP1807": {
+      "flight_number": "ISP1807",
+      "registration": "EP-JIB",
+      "type": null,
+      "icao24": "732922",
+      "tracked_from": null,
+      "tracked_to": null,
+      "sources": [
+        "board THR"
+      ]
+    },
+    "IRM1052": {
+      "flight_number": "IRM1052",
+      "registration": "EP-MMT",
+      "type": "A343",
+      "icao24": "7335b4",
+      "tracked_from": "2026-12-30T22:09:00+03:30",
+      "tracked_to": "2026-12-30T23:24:06+03:30",
+      "sources": [
+        "flightradar24"
+      ]
+    }
+  }
+}

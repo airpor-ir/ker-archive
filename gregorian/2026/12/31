@@ -429,16 +429,16 @@
       },
       "flight_type": "domestic",
       "scheduled": "2026-12-31T13:30:00",
-      "estimated": null,
+      "estimated": "2026-12-31T13:30:00",
       "actual": null,
-      "dispatch_status": {
-        "en": "On Time",
-        "fa": "طبق برنامه"
+      "dispatch_status": null,
+      "remark": {
+        "en": "Arrival Announced",
+        "fa": "اعلام ورود"
       },
-      "remark": null,
       "board_status": {
         "en": null,
-        "fa": "طبق برنامه"
+        "fa": "اعلام ورود | اعلام ورود"
       },
       "belt": null,
       "board_registration": null,
@@ -446,7 +446,41 @@
       "first_seen": "2026-12-30T20:45:00+03:30",
       "last_seen": null,
       "gone_at": null,
-      "history": []
+      "history": [
+        {
+          "at": "2026-12-31T13:12:10+03:30",
+          "changes": {
+            "estimated": [
+              null,
+              "2026-12-31T13:30:00"
+            ],
+            "dispatch_status": [
+              {
+                "en": "On Time",
+                "fa": "طبق برنامه"
+              },
+              null
+            ],
+            "remark": [
+              null,
+              {
+                "en": "Arrival Announced",
+                "fa": "اعلام ورود"
+              }
+            ],
+            "board_status": [
+              {
+                "en": null,
+                "fa": "طبق برنامه"
+              },
+              {
+                "en": null,
+                "fa": "اعلام ورود | اعلام ورود"
+              }
+            ]
+          }
+        }
+      ]
     },
     "IRA3492": {
       "flight_number": "IRA3492",
@@ -460,16 +494,16 @@
       },
       "flight_type": "domestic",
       "scheduled": "2026-12-31T14:00:00",
-      "estimated": null,
+      "estimated": "2026-12-31T14:00:00",
       "actual": null,
-      "dispatch_status": {
-        "en": "On Time",
-        "fa": "طبق برنامه"
+      "dispatch_status": null,
+      "remark": {
+        "en": "Arrival Announced",
+        "fa": "اعلام ورود"
       },
-      "remark": null,
       "board_status": {
         "en": null,
-        "fa": "طبق برنامه"
+        "fa": "اعلام ورود | اعلام ورود"
       },
       "belt": null,
       "board_registration": null,
@@ -477,7 +511,41 @@
       "first_seen": "2026-12-30T20:45:00+03:30",
       "last_seen": null,
       "gone_at": null,
-      "history": []
+      "history": [
+        {
+          "at": "2026-12-31T13:12:10+03:30",
+          "changes": {
+            "estimated": [
+              null,
+              "2026-12-31T14:00:00"
+            ],
+            "dispatch_status": [
+              {
+                "en": "On Time",
+                "fa": "طبق برنامه"
+              },
+              null
+            ],
+            "remark": [
+              null,
+              {
+                "en": "Arrival Announced",
+                "fa": "اعلام ورود"
+              }
+            ],
+            "board_status": [
+              {
+                "en": null,
+                "fa": "طبق برنامه"
+              },
+              {
+                "en": null,
+                "fa": "اعلام ورود | اعلام ورود"
+              }
+            ]
+          }
+        }
+      ]
     },
     "IRM1076": {
       "flight_number": "IRM1076",
@@ -1023,8 +1091,14 @@
       "estimated": null,
       "actual": null,
       "dispatch_status": null,
-      "remark": null,
-      "board_status": null,
+      "remark": {
+        "en": "Check-in Now",
+        "fa": "پذیرش مسافر"
+      },
+      "board_status": {
+        "en": null,
+        "fa": "پذیرش مسافر"
+      },
       "gate": null,
       "check_in_text": "3-4",
       "id_control": null,
@@ -1054,6 +1128,25 @@
             "check_in_text": [
               null,
               "3-4"
+            ]
+          }
+        },
+        {
+          "at": "2026-12-31T13:12:10+03:30",
+          "changes": {
+            "remark": [
+              null,
+              {
+                "en": "Check-in Now",
+                "fa": "پذیرش مسافر"
+              }
+            ],
+            "board_status": [
+              null,
+              {
+                "en": null,
+                "fa": "پذیرش مسافر"
+              }
             ]
           }
         }

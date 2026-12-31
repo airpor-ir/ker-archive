@@ -1839,15 +1839,9 @@
       "scheduled": "2026-12-31T18:15:00",
       "estimated": null,
       "actual": null,
-      "dispatch_status": {
-        "en": "On Time",
-        "fa": "طبق برنامه"
-      },
+      "dispatch_status": null,
       "remark": null,
-      "board_status": {
-        "en": null,
-        "fa": "طبق برنامه"
-      },
+      "board_status": null,
       "gate": null,
       "check_in_text": "3-4",
       "id_control": null,
@@ -1863,6 +1857,25 @@
             "check_in_text": [
               null,
               "3-4"
+            ]
+          }
+        },
+        {
+          "at": "2026-12-31T16:21:34+03:30",
+          "changes": {
+            "dispatch_status": [
+              {
+                "en": "On Time",
+                "fa": "طبق برنامه"
+              },
+              null
+            ],
+            "board_status": [
+              {
+                "en": null,
+                "fa": "طبق برنامه"
+              },
+              null
             ]
           }
         }

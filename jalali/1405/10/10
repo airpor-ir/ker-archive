@@ -2696,17 +2696,11 @@
       "scheduled": "2026-12-31T22:30:00",
       "estimated": null,
       "actual": null,
-      "dispatch_status": {
-        "en": "On Time",
-        "fa": "طبق برنامه"
-      },
+      "dispatch_status": null,
       "remark": null,
-      "board_status": {
-        "en": null,
-        "fa": "طبق برنامه"
-      },
+      "board_status": null,
       "gate": null,
-      "check_in_text": null,
+      "check_in_text": "3",
       "id_control": null,
       "board_registration": null,
       "board_aircraft": "CRJ200",
@@ -2733,6 +2727,29 @@
             "gone_at": [
               "2026-12-31T18:11:36+03:30",
               null
+            ]
+          }
+        },
+        {
+          "at": "2026-12-31T20:41:36+03:30",
+          "changes": {
+            "dispatch_status": [
+              {
+                "en": "On Time",
+                "fa": "طبق برنامه"
+              },
+              null
+            ],
+            "board_status": [
+              {
+                "en": null,
+                "fa": "طبق برنامه"
+              },
+              null
+            ],
+            "check_in_text": [
+              null,
+              "3"
             ]
           }
         }

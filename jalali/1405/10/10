@@ -885,16 +885,16 @@
       },
       "flight_type": "domestic",
       "scheduled": "2026-12-31T17:30:00",
-      "estimated": "2026-12-31T17:20:00",
-      "actual": null,
-      "dispatch_status": null,
-      "remark": {
-        "en": "Arrival Announced",
-        "fa": "اعلام ورود"
+      "estimated": null,
+      "actual": "2026-12-31T17:14:00",
+      "dispatch_status": {
+        "en": "Arrived",
+        "fa": "نشست"
       },
+      "remark": null,
       "board_status": {
         "en": null,
-        "fa": "اعلام ورود | اعلام ورود"
+        "fa": "نشست17:14"
       },
       "belt": null,
       "board_registration": null,
@@ -935,6 +935,43 @@
               }
             ]
           }
+        },
+        {
+          "at": "2026-12-31T17:21:35+03:30",
+          "changes": {
+            "estimated": [
+              "2026-12-31T17:20:00",
+              null
+            ],
+            "actual": [
+              null,
+              "2026-12-31T17:14:00"
+            ],
+            "dispatch_status": [
+              null,
+              {
+                "en": "Arrived",
+                "fa": "نشست"
+              }
+            ],
+            "remark": [
+              {
+                "en": "Arrival Announced",
+                "fa": "اعلام ورود"
+              },
+              null
+            ],
+            "board_status": [
+              {
+                "en": null,
+                "fa": "اعلام ورود | اعلام ورود"
+              },
+              {
+                "en": null,
+                "fa": "نشست17:14"
+              }
+            ]
+          }
         }
       ]
     },
@@ -950,16 +987,16 @@
       },
       "flight_type": "domestic",
       "scheduled": "2026-12-31T18:00:00",
-      "estimated": null,
+      "estimated": "2026-12-31T17:55:00",
       "actual": null,
-      "dispatch_status": {
-        "en": "On Time",
-        "fa": "طبق برنامه"
+      "dispatch_status": null,
+      "remark": {
+        "en": "Arrival Announced",
+        "fa": "اعلام ورود"
       },
-      "remark": null,
       "board_status": {
         "en": null,
-        "fa": "طبق برنامه"
+        "fa": "اعلام ورود | اعلام ورود"
       },
       "belt": null,
       "board_registration": null,
@@ -967,7 +1004,41 @@
       "first_seen": "2026-12-31T02:22:21+03:30",
       "last_seen": null,
       "gone_at": null,
-      "history": []
+      "history": [
+        {
+          "at": "2026-12-31T17:21:35+03:30",
+          "changes": {
+            "estimated": [
+              null,
+              "2026-12-31T17:55:00"
+            ],
+            "dispatch_status": [
+              {
+                "en": "On Time",
+                "fa": "طبق برنامه"
+              },
+              null
+            ],
+            "remark": [
+              null,
+              {
+                "en": "Arrival Announced",
+                "fa": "اعلام ورود"
+              }
+            ],
+            "board_status": [
+              {
+                "en": null,
+                "fa": "طبق برنامه"
+              },
+              {
+                "en": null,
+                "fa": "اعلام ورود | اعلام ورود"
+              }
+            ]
+          }
+        }
+      ]
     },
     "AXV7736": {
       "flight_number": "AXV7736",

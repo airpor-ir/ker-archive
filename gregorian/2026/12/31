@@ -655,13 +655,10 @@
         "en": "Arrived",
         "fa": "نشست"
       },
-      "remark": {
-        "en": "Baggage Claim Closed",
-        "fa": "پایان دریافت بار"
-      },
+      "remark": null,
       "board_status": {
         "en": null,
-        "fa": "نشست14:00 | پایان دریافت بار"
+        "fa": "نشست14:00"
       },
       "belt": null,
       "board_registration": null,
@@ -783,6 +780,28 @@
               {
                 "en": null,
                 "fa": "نشست14:00 | پایان دریافت بار"
+              }
+            ]
+          }
+        },
+        {
+          "at": "2026-12-31T15:22:10+03:30",
+          "changes": {
+            "remark": [
+              {
+                "en": "Baggage Claim Closed",
+                "fa": "پایان دریافت بار"
+              },
+              null
+            ],
+            "board_status": [
+              {
+                "en": null,
+                "fa": "نشست14:00 | پایان دریافت بار"
+              },
+              {
+                "en": null,
+                "fa": "نشست14:00"
               }
             ]
           }
@@ -1628,15 +1647,15 @@
       "flight_type": "domestic",
       "scheduled": "2026-12-31T15:00:00",
       "estimated": null,
-      "actual": null,
-      "dispatch_status": null,
-      "remark": {
-        "en": "Check-in Closed",
-        "fa": "پایان پذیرش مسافر"
+      "actual": "2026-12-31T15:15:00",
+      "dispatch_status": {
+        "en": "Departed",
+        "fa": "پروازکرد"
       },
+      "remark": null,
       "board_status": {
         "en": null,
-        "fa": "ورود به سالن بازرسی | پایان پذیرش مسافر"
+        "fa": "پروازکرد15:15"
       },
       "gate": null,
       "check_in_text": "9-10",
@@ -1716,6 +1735,39 @@
               {
                 "en": null,
                 "fa": "ورود به سالن بازرسی | پایان پذیرش مسافر"
+              }
+            ]
+          }
+        },
+        {
+          "at": "2026-12-31T15:22:10+03:30",
+          "changes": {
+            "actual": [
+              null,
+              "2026-12-31T15:15:00"
+            ],
+            "dispatch_status": [
+              null,
+              {
+                "en": "Departed",
+                "fa": "پروازکرد"
+              }
+            ],
+            "remark": [
+              {
+                "en": "Check-in Closed",
+                "fa": "پایان پذیرش مسافر"
+              },
+              null
+            ],
+            "board_status": [
+              {
+                "en": null,
+                "fa": "ورود به سالن بازرسی | پایان پذیرش مسافر"
+              },
+              {
+                "en": null,
+                "fa": "پروازکرد15:15"
               }
             ]
           }

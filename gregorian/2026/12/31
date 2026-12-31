@@ -503,10 +503,13 @@
         "en": "Arrived",
         "fa": "نشست"
       },
-      "remark": null,
+      "remark": {
+        "en": "Baggage Claim",
+        "fa": "دریافت بار"
+      },
       "board_status": {
         "en": null,
-        "fa": "نشست13:35"
+        "fa": "نشست13:35 | دریافت بار"
       },
       "belt": null,
       "board_registration": null,
@@ -581,6 +584,28 @@
               {
                 "en": null,
                 "fa": "نشست13:35"
+              }
+            ]
+          }
+        },
+        {
+          "at": "2026-12-31T14:02:07+03:30",
+          "changes": {
+            "remark": [
+              null,
+              {
+                "en": "Baggage Claim",
+                "fa": "دریافت بار"
+              }
+            ],
+            "board_status": [
+              {
+                "en": null,
+                "fa": "نشست13:35"
+              },
+              {
+                "en": null,
+                "fa": "نشست13:35 | دریافت بار"
               }
             ]
           }
@@ -1358,7 +1383,7 @@
       },
       "board_status": {
         "en": null,
-        "fa": "پذیرش مسافر"
+        "fa": "ورود به سالن بازرسی | پذیرش مسافر"
       },
       "gate": null,
       "check_in_text": "9-10",
@@ -1399,6 +1424,21 @@
             "check_in_text": [
               null,
               "9-10"
+            ]
+          }
+        },
+        {
+          "at": "2026-12-31T14:02:07+03:30",
+          "changes": {
+            "board_status": [
+              {
+                "en": null,
+                "fa": "پذیرش مسافر"
+              },
+              {
+                "en": null,
+                "fa": "ورود به سالن بازرسی | پذیرش مسافر"
+              }
             ]
           }
         }

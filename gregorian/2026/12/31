@@ -827,12 +827,12 @@
         "fa": "نشست"
       },
       "remark": {
-        "en": "Baggage Claim",
-        "fa": "دریافت بار"
+        "en": "Baggage Claim Closed",
+        "fa": "پایان دریافت بار"
       },
       "board_status": {
         "en": null,
-        "fa": "نشست17:32 | دریافت بار"
+        "fa": "نشست17:32 | پایان دریافت بار"
       },
       "belt": null,
       "board_registration": null,
@@ -929,6 +929,31 @@
               {
                 "en": null,
                 "fa": "نشست17:32 | دریافت بار"
+              }
+            ]
+          }
+        },
+        {
+          "at": "2026-12-31T18:11:36+03:30",
+          "changes": {
+            "remark": [
+              {
+                "en": "Baggage Claim",
+                "fa": "دریافت بار"
+              },
+              {
+                "en": "Baggage Claim Closed",
+                "fa": "پایان دریافت بار"
+              }
+            ],
+            "board_status": [
+              {
+                "en": null,
+                "fa": "نشست17:32 | دریافت بار"
+              },
+              {
+                "en": null,
+                "fa": "نشست17:32 | پایان دریافت بار"
               }
             ]
           }
@@ -2447,8 +2472,8 @@
       "board_registration": null,
       "board_aircraft": "CRJ200",
       "first_seen": "2026-12-31T04:02:11+03:30",
-      "last_seen": null,
-      "gone_at": null,
+      "last_seen": "2026-12-31T18:01:37+03:30",
+      "gone_at": "2026-12-31T18:11:36+03:30",
       "history": [
         {
           "at": "2026-12-31T06:02:11+03:30",

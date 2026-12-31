@@ -1857,8 +1857,14 @@
       "estimated": null,
       "actual": null,
       "dispatch_status": null,
-      "remark": null,
-      "board_status": null,
+      "remark": {
+        "en": "Check-in Now",
+        "fa": "پذیرش مسافر"
+      },
+      "board_status": {
+        "en": null,
+        "fa": "پذیرش مسافر"
+      },
       "gate": null,
       "check_in_text": "1-2",
       "id_control": null,
@@ -1888,6 +1894,25 @@
             "check_in_text": [
               null,
               "1-2"
+            ]
+          }
+        },
+        {
+          "at": "2026-12-31T16:41:37+03:30",
+          "changes": {
+            "remark": [
+              null,
+              {
+                "en": "Check-in Now",
+                "fa": "پذیرش مسافر"
+              }
+            ],
+            "board_status": [
+              null,
+              {
+                "en": null,
+                "fa": "پذیرش مسافر"
+              }
             ]
           }
         }

@@ -126,8 +126,8 @@
       "board_registration": null,
       "board_aircraft": "EMB145",
       "first_seen": "2026-12-31T14:52:08+03:30",
-      "last_seen": null,
-      "gone_at": null,
+      "last_seen": "2027-01-01T19:21:32+03:30",
+      "gone_at": "2027-01-01T20:51:31+03:30",
       "history": [
         {
           "at": "2027-01-01T14:11:41+03:30",
@@ -652,8 +652,8 @@
       "board_registration": null,
       "board_aircraft": "146-100",
       "first_seen": "2026-12-31T14:02:07+03:30",
-      "last_seen": null,
-      "gone_at": null,
+      "last_seen": "2027-01-01T19:21:32+03:30",
+      "gone_at": "2027-01-01T20:51:31+03:30",
       "history": [
         {
           "at": "2027-01-01T14:11:41+03:30",
@@ -1185,15 +1185,15 @@
       "flight_type": "domestic",
       "scheduled": "2027-01-01T19:40:00",
       "estimated": null,
-      "actual": null,
-      "dispatch_status": null,
-      "remark": {
-        "en": "Check-in Closed",
-        "fa": "پایان پذیرش مسافر"
+      "actual": "2027-01-01T19:43:00",
+      "dispatch_status": {
+        "en": "Departed",
+        "fa": "پروازکرد"
       },
+      "remark": null,
       "board_status": {
         "en": null,
-        "fa": "ورود به سالن بازرسی | پایان پذیرش مسافر"
+        "fa": "پروازکرد19:43"
       },
       "gate": null,
       "check_in_text": "1-4",
@@ -1234,6 +1234,39 @@
             "check_in_text": [
               null,
               "1-4"
+            ]
+          }
+        },
+        {
+          "at": "2027-01-01T20:51:31+03:30",
+          "changes": {
+            "actual": [
+              null,
+              "2027-01-01T19:43:00"
+            ],
+            "dispatch_status": [
+              null,
+              {
+                "en": "Departed",
+                "fa": "پروازکرد"
+              }
+            ],
+            "remark": [
+              {
+                "en": "Check-in Closed",
+                "fa": "پایان پذیرش مسافر"
+              },
+              null
+            ],
+            "board_status": [
+              {
+                "en": null,
+                "fa": "ورود به سالن بازرسی | پایان پذیرش مسافر"
+              },
+              {
+                "en": null,
+                "fa": "پروازکرد19:43"
+              }
             ]
           }
         }

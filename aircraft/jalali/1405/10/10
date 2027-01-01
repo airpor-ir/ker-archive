@@ -55,6 +55,17 @@
         "board THR"
       ]
     },
+    "QSM1268": {
+      "flight_number": "QSM1268",
+      "registration": "EP-FQI",
+      "type": "F100",
+      "icao24": "731a29",
+      "tracked_from": "2026-12-31T16:23:47+03:30",
+      "tracked_to": "2026-12-31T16:23:47+03:30",
+      "sources": [
+        "flightradar24"
+      ]
+    },
     "IRM1055": {
       "flight_number": "IRM1055",
       "registration": "EP-MJC",
@@ -88,6 +99,17 @@
       "tracked_to": null,
       "sources": [
         "board THR"
+      ]
+    },
+    "QSM1269": {
+      "flight_number": "QSM1269",
+      "registration": "EP-FQI",
+      "type": "F100",
+      "icao24": "731a29",
+      "tracked_from": "2026-12-31T14:21:00+03:30",
+      "tracked_to": "2026-12-31T14:21:00+03:30",
+      "sources": [
+        "flightradar24"
       ]
     },
     "IRA3493": {

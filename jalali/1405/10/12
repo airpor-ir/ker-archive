@@ -12,16 +12,16 @@
       },
       "flight_type": "domestic",
       "scheduled": "2027-01-02T00:30:00",
-      "estimated": "2027-01-02T00:15:00",
-      "actual": null,
-      "dispatch_status": null,
-      "remark": {
-        "en": "Arrival Announced",
-        "fa": "اعلام ورود"
+      "estimated": null,
+      "actual": "2027-01-02T00:24:00",
+      "dispatch_status": {
+        "en": "Arrived",
+        "fa": "نشست"
       },
+      "remark": null,
       "board_status": {
         "en": null,
-        "fa": "اعلام ورود"
+        "fa": "نشست00:24"
       },
       "belt": null,
       "board_registration": null,
@@ -59,6 +59,43 @@
               {
                 "en": null,
                 "fa": "اعلام ورود"
+              }
+            ]
+          }
+        },
+        {
+          "at": "2027-01-02T00:32:13+03:30",
+          "changes": {
+            "estimated": [
+              "2027-01-02T00:15:00",
+              null
+            ],
+            "actual": [
+              null,
+              "2027-01-02T00:24:00"
+            ],
+            "dispatch_status": [
+              null,
+              {
+                "en": "Arrived",
+                "fa": "نشست"
+              }
+            ],
+            "remark": [
+              {
+                "en": "Arrival Announced",
+                "fa": "اعلام ورود"
+              },
+              null
+            ],
+            "board_status": [
+              {
+                "en": null,
+                "fa": "اعلام ورود"
+              },
+              {
+                "en": null,
+                "fa": "نشست00:24"
               }
             ]
           }
@@ -216,6 +253,37 @@
       "board_registration": null,
       "board_aircraft": "CRJ200",
       "first_seen": "2027-01-01T19:21:32+03:30",
+      "last_seen": null,
+      "gone_at": null,
+      "history": []
+    },
+    "IRM1055": {
+      "flight_number": "IRM1055",
+      "airline": {
+        "en": "Mahan Air",
+        "fa": "ماهان"
+      },
+      "airport": {
+        "en": "Tehran",
+        "fa": "تهران"
+      },
+      "flight_type": "domestic",
+      "scheduled": "2027-01-02T18:10:00",
+      "estimated": null,
+      "actual": null,
+      "dispatch_status": {
+        "en": "On Time",
+        "fa": "طبق برنامه"
+      },
+      "remark": null,
+      "board_status": {
+        "en": null,
+        "fa": "طبق برنامه"
+      },
+      "belt": null,
+      "board_registration": null,
+      "board_aircraft": "A340",
+      "first_seen": "2027-01-02T00:32:13+03:30",
       "last_seen": null,
       "gone_at": null,
       "history": []

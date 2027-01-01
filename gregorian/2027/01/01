@@ -228,8 +228,8 @@
       "board_registration": null,
       "board_aircraft": "EMB145",
       "first_seen": "2026-12-31T18:31:59+03:30",
-      "last_seen": null,
-      "gone_at": null,
+      "last_seen": "2027-01-01T23:31:32+03:30",
+      "gone_at": "2027-01-02T00:32:13+03:30",
       "history": [
         {
           "at": "2027-01-01T14:11:41+03:30",
@@ -299,8 +299,8 @@
       "board_registration": null,
       "board_aircraft": "146-100",
       "first_seen": "2026-12-31T20:11:35+03:30",
-      "last_seen": null,
-      "gone_at": null,
+      "last_seen": "2027-01-01T23:31:32+03:30",
+      "gone_at": "2027-01-02T00:32:13+03:30",
       "history": [
         {
           "at": "2027-01-01T14:11:41+03:30",
@@ -404,8 +404,8 @@
       "board_registration": null,
       "board_aircraft": "B737-400",
       "first_seen": "2026-12-31T22:31:26+03:30",
-      "last_seen": null,
-      "gone_at": null,
+      "last_seen": "2027-01-01T23:31:32+03:30",
+      "gone_at": "2027-01-02T00:32:13+03:30",
       "history": [
         {
           "at": "2027-01-01T15:41:33+03:30",
@@ -509,8 +509,8 @@
       "board_registration": null,
       "board_aircraft": "BAE146",
       "first_seen": "2026-12-31T23:21:31+03:30",
-      "last_seen": null,
-      "gone_at": null,
+      "last_seen": "2027-01-01T23:31:32+03:30",
+      "gone_at": "2027-01-02T00:32:13+03:30",
       "history": [
         {
           "at": "2027-01-01T19:21:32+03:30",
@@ -580,8 +580,8 @@
       "board_registration": null,
       "board_aircraft": "A340",
       "first_seen": "2027-01-01T00:51:31+03:30",
-      "last_seen": null,
-      "gone_at": null,
+      "last_seen": "2027-01-01T23:31:32+03:30",
+      "gone_at": "2027-01-02T00:32:13+03:30",
       "history": [
         {
           "at": "2027-01-01T19:21:32+03:30",
@@ -786,8 +786,8 @@
       "board_registration": null,
       "board_aircraft": "100",
       "first_seen": "2026-12-31T18:21:34+03:30",
-      "last_seen": null,
-      "gone_at": null,
+      "last_seen": "2027-01-01T23:31:32+03:30",
+      "gone_at": "2027-01-02T00:32:13+03:30",
       "history": [
         {
           "at": "2027-01-01T14:11:41+03:30",
@@ -853,8 +853,8 @@
       "board_registration": null,
       "board_aircraft": "EMB145",
       "first_seen": "2026-12-31T19:11:37+03:30",
-      "last_seen": null,
-      "gone_at": null,
+      "last_seen": "2027-01-01T23:31:32+03:30",
+      "gone_at": "2027-01-02T00:32:13+03:30",
       "history": [
         {
           "at": "2027-01-01T14:11:41+03:30",
@@ -920,8 +920,8 @@
       "board_registration": null,
       "board_aircraft": "146-100",
       "first_seen": "2026-12-31T21:41:36+03:30",
-      "last_seen": null,
-      "gone_at": null,
+      "last_seen": "2027-01-01T23:31:32+03:30",
+      "gone_at": "2027-01-02T00:32:13+03:30",
       "history": [
         {
           "at": "2027-01-01T14:11:41+03:30",
@@ -1029,8 +1029,8 @@
       "board_registration": null,
       "board_aircraft": "737",
       "first_seen": "2027-01-01T00:51:31+03:30",
-      "last_seen": null,
-      "gone_at": null,
+      "last_seen": "2027-01-01T23:31:32+03:30",
+      "gone_at": "2027-01-02T00:32:13+03:30",
       "history": [
         {
           "at": "2027-01-01T15:41:33+03:30",
@@ -1134,8 +1134,8 @@
       "board_registration": null,
       "board_aircraft": "BAE146",
       "first_seen": "2027-01-01T00:51:31+03:30",
-      "last_seen": null,
-      "gone_at": null,
+      "last_seen": "2027-01-01T23:31:32+03:30",
+      "gone_at": "2027-01-02T00:32:13+03:30",
       "history": [
         {
           "at": "2027-01-01T19:21:32+03:30",
@@ -1201,8 +1201,8 @@
       "board_registration": null,
       "board_aircraft": "A340",
       "first_seen": "2027-01-01T03:51:33+03:30",
-      "last_seen": null,
-      "gone_at": null,
+      "last_seen": "2027-01-01T23:31:32+03:30",
+      "gone_at": "2027-01-02T00:32:13+03:30",
       "history": [
         {
           "at": "2027-01-01T19:21:32+03:30",

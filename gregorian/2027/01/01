@@ -19,12 +19,12 @@
         "fa": "نشست"
       },
       "remark": {
-        "en": "Baggage Claim",
-        "fa": "دریافت بار"
+        "en": "Baggage Claim Closed",
+        "fa": "پایان دریافت بار"
       },
       "board_status": {
         "en": null,
-        "fa": "نشست00:25 | دریافت بار"
+        "fa": "نشست00:25 | پایان دریافت بار"
       },
       "belt": null,
       "board_registration": null,
@@ -65,6 +65,31 @@
               {
                 "en": null,
                 "fa": "نشست00:25 | دریافت بار"
+              }
+            ]
+          }
+        },
+        {
+          "at": "2027-01-01T03:51:33+03:30",
+          "changes": {
+            "remark": [
+              {
+                "en": "Baggage Claim",
+                "fa": "دریافت بار"
+              },
+              {
+                "en": "Baggage Claim Closed",
+                "fa": "پایان دریافت بار"
+              }
+            ],
+            "board_status": [
+              {
+                "en": null,
+                "fa": "نشست00:25 | دریافت بار"
+              },
+              {
+                "en": null,
+                "fa": "نشست00:25 | پایان دریافت بار"
               }
             ]
           }
@@ -517,6 +542,39 @@
       "board_registration": null,
       "board_aircraft": "BAE146",
       "first_seen": "2027-01-01T00:51:31+03:30",
+      "last_seen": null,
+      "gone_at": null,
+      "history": []
+    },
+    "IRM1052": {
+      "flight_number": "IRM1052",
+      "airline": {
+        "en": "Mahan Air",
+        "fa": "ماهان"
+      },
+      "airport": {
+        "en": "Tehran",
+        "fa": "تهران"
+      },
+      "flight_type": "domestic",
+      "scheduled": "2027-01-01T19:40:00",
+      "estimated": null,
+      "actual": null,
+      "dispatch_status": {
+        "en": "On Time",
+        "fa": "طبق برنامه"
+      },
+      "remark": null,
+      "board_status": {
+        "en": null,
+        "fa": "طبق برنامه"
+      },
+      "gate": null,
+      "check_in_text": null,
+      "id_control": null,
+      "board_registration": null,
+      "board_aircraft": "A340",
+      "first_seen": "2027-01-01T03:51:33+03:30",
       "last_seen": null,
       "gone_at": null,
       "history": []

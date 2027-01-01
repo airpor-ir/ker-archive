@@ -10,7 +10,63 @@
       "sources": [
         "board THR"
       ]
+    },
+    "RAI7534": {
+      "flight_number": "RAI7534",
+      "registration": "EP-NEC",
+      "type": null,
+      "icao24": "7338a3",
+      "tracked_from": null,
+      "tracked_to": null,
+      "sources": [
+        "board THR"
+      ]
+    },
+    "IRM1051": {
+      "flight_number": "IRM1051",
+      "registration": "EP-MOR",
+      "type": null,
+      "icao24": "7335f2",
+      "tracked_from": null,
+      "tracked_to": null,
+      "sources": [
+        "board THR"
+      ]
+    },
+    "ISP1806": {
+      "flight_number": "ISP1806",
+      "registration": "EP-JIB",
+      "type": null,
+      "icao24": "732922",
+      "tracked_from": null,
+      "tracked_to": null,
+      "sources": [
+        "board THR"
+      ]
     }
   },
-  "departures": {}
+  "departures": {
+    "IRM1050": {
+      "flight_number": "IRM1050",
+      "registration": "EP-MMT",
+      "type": null,
+      "icao24": "7335b4",
+      "tracked_from": null,
+      "tracked_to": null,
+      "sources": [
+        "board THR"
+      ]
+    },
+    "RAI7535": {
+      "flight_number": "RAI7535",
+      "registration": "EP-NEC",
+      "type": null,
+      "icao24": "7338a3",
+      "tracked_from": null,
+      "tracked_to": null,
+      "sources": [
+        "board THR"
+      ]
+    }
+  }
 }

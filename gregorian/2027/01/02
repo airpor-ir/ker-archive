@@ -18,10 +18,13 @@
         "en": "Arrived",
         "fa": "نشست"
       },
-      "remark": null,
+      "remark": {
+        "en": "Baggage Claim Closed",
+        "fa": "پایان دریافت بار"
+      },
       "board_status": {
         "en": null,
-        "fa": "نشست00:24"
+        "fa": "نشست00:24 | پایان دریافت بار"
       },
       "belt": null,
       "board_registration": null,
@@ -96,6 +99,28 @@
               {
                 "en": null,
                 "fa": "نشست00:24"
+              }
+            ]
+          }
+        },
+        {
+          "at": "2027-01-02T02:11:33+03:30",
+          "changes": {
+            "remark": [
+              null,
+              {
+                "en": "Baggage Claim Closed",
+                "fa": "پایان دریافت بار"
+              }
+            ],
+            "board_status": [
+              {
+                "en": null,
+                "fa": "نشست00:24"
+              },
+              {
+                "en": null,
+                "fa": "نشست00:24 | پایان دریافت بار"
               }
             ]
           }
@@ -304,24 +329,42 @@
       "scheduled": "2027-01-02T05:20:00",
       "estimated": null,
       "actual": null,
-      "dispatch_status": {
-        "en": "On Time",
-        "fa": "طبق برنامه"
-      },
+      "dispatch_status": null,
       "remark": null,
-      "board_status": {
-        "en": null,
-        "fa": "طبق برنامه"
-      },
+      "board_status": null,
       "gate": null,
-      "check_in_text": null,
+      "check_in_text": "1-4",
       "id_control": null,
       "board_registration": null,
       "board_aircraft": "146-100",
       "first_seen": "2027-01-01T14:11:41+03:30",
       "last_seen": null,
       "gone_at": null,
-      "history": []
+      "history": [
+        {
+          "at": "2027-01-02T02:11:33+03:30",
+          "changes": {
+            "dispatch_status": [
+              {
+                "en": "On Time",
+                "fa": "طبق برنامه"
+              },
+              null
+            ],
+            "board_status": [
+              {
+                "en": null,
+                "fa": "طبق برنامه"
+              },
+              null
+            ],
+            "check_in_text": [
+              null,
+              "1-4"
+            ]
+          }
+        }
+      ]
     },
     "QSM1289": {
       "flight_number": "QSM1289",
@@ -484,6 +527,39 @@
       "board_registration": null,
       "board_aircraft": "CRJ200",
       "first_seen": "2027-01-01T20:51:31+03:30",
+      "last_seen": null,
+      "gone_at": null,
+      "history": []
+    },
+    "IRM1052": {
+      "flight_number": "IRM1052",
+      "airline": {
+        "en": "Mahan Air",
+        "fa": "ماهان"
+      },
+      "airport": {
+        "en": "Tehran",
+        "fa": "تهران"
+      },
+      "flight_type": "domestic",
+      "scheduled": "2027-01-02T19:40:00",
+      "estimated": null,
+      "actual": null,
+      "dispatch_status": {
+        "en": "On Time",
+        "fa": "طبق برنامه"
+      },
+      "remark": null,
+      "board_status": {
+        "en": null,
+        "fa": "طبق برنامه"
+      },
+      "gate": null,
+      "check_in_text": null,
+      "id_control": null,
+      "board_registration": null,
+      "board_aircraft": "A340",
+      "first_seen": "2027-01-02T02:11:33+03:30",
       "last_seen": null,
       "gone_at": null,
       "history": []

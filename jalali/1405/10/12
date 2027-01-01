@@ -12,16 +12,16 @@
       },
       "flight_type": "domestic",
       "scheduled": "2027-01-02T00:30:00",
-      "estimated": null,
+      "estimated": "2027-01-02T00:15:00",
       "actual": null,
-      "dispatch_status": {
-        "en": "On Time",
-        "fa": "طبق برنامه"
+      "dispatch_status": null,
+      "remark": {
+        "en": "Arrival Announced",
+        "fa": "اعلام ورود"
       },
-      "remark": null,
       "board_status": {
         "en": null,
-        "fa": "طبق برنامه"
+        "fa": "اعلام ورود"
       },
       "belt": null,
       "board_registration": null,
@@ -29,7 +29,41 @@
       "first_seen": "2027-01-01T14:11:41+03:30",
       "last_seen": null,
       "gone_at": null,
-      "history": []
+      "history": [
+        {
+          "at": "2027-01-01T23:31:32+03:30",
+          "changes": {
+            "estimated": [
+              null,
+              "2027-01-02T00:15:00"
+            ],
+            "dispatch_status": [
+              {
+                "en": "On Time",
+                "fa": "طبق برنامه"
+              },
+              null
+            ],
+            "remark": [
+              null,
+              {
+                "en": "Arrival Announced",
+                "fa": "اعلام ورود"
+              }
+            ],
+            "board_status": [
+              {
+                "en": null,
+                "fa": "طبق برنامه"
+              },
+              {
+                "en": null,
+                "fa": "اعلام ورود"
+              }
+            ]
+          }
+        }
+      ]
     },
     "QSM1288": {
       "flight_number": "QSM1288",

@@ -22,6 +22,17 @@
         "board THR"
       ]
     },
+    "KIS7006": {
+      "flight_number": "KIS7006",
+      "registration": "EP-LCQ",
+      "type": "F100",
+      "icao24": "733071",
+      "tracked_from": "2027-01-01T10:18:13+03:30",
+      "tracked_to": "2027-01-01T10:18:13+03:30",
+      "sources": [
+        "flightradar24"
+      ]
+    },
     "IRM1051": {
       "flight_number": "IRM1051",
       "registration": "EP-MOR",
@@ -43,6 +54,28 @@
       "sources": [
         "board THR"
       ]
+    },
+    "IRM1076": {
+      "flight_number": "IRM1076",
+      "registration": "EP-MOI",
+      "type": "RJ1H",
+      "icao24": "7335e9",
+      "tracked_from": "2027-01-01T15:52:00+03:30",
+      "tracked_to": "2027-01-01T15:52:00+03:30",
+      "sources": [
+        "flightradar24"
+      ]
+    },
+    "IRM1055": {
+      "flight_number": "IRM1055",
+      "registration": "EP-MJC",
+      "type": null,
+      "icao24": "733543",
+      "tracked_from": null,
+      "tracked_to": null,
+      "sources": [
+        "board THR"
+      ]
     }
   },
   "departures": {
@@ -57,11 +90,66 @@
         "board THR"
       ]
     },
+    "KIS7005": {
+      "flight_number": "KIS7005",
+      "registration": "EP-LCQ",
+      "type": "F100",
+      "icao24": "733071",
+      "tracked_from": "2027-01-01T12:35:56+03:30",
+      "tracked_to": "2027-01-01T13:28:54+03:30",
+      "sources": [
+        "flightradar24"
+      ]
+    },
     "RAI7535": {
       "flight_number": "RAI7535",
       "registration": "EP-NEC",
       "type": null,
       "icao24": "7338a3",
+      "tracked_from": null,
+      "tracked_to": null,
+      "sources": [
+        "board THR"
+      ]
+    },
+    "IRM1054": {
+      "flight_number": "IRM1054",
+      "registration": "EP-MOR",
+      "type": null,
+      "icao24": "7335f2",
+      "tracked_from": null,
+      "tracked_to": null,
+      "sources": [
+        "board THR"
+      ]
+    },
+    "ISP1807": {
+      "flight_number": "ISP1807",
+      "registration": "EP-JIB",
+      "type": null,
+      "icao24": "732922",
+      "tracked_from": null,
+      "tracked_to": null,
+      "sources": [
+        "board THR"
+      ]
+    },
+    "IRM1077": {
+      "flight_number": "IRM1077",
+      "registration": "EP-MOI",
+      "type": "RJ1H",
+      "icao24": "7335e9",
+      "tracked_from": "2027-01-01T18:13:00+03:30",
+      "tracked_to": "2027-01-01T18:13:00+03:30",
+      "sources": [
+        "flightradar24"
+      ]
+    },
+    "IRM1052": {
+      "flight_number": "IRM1052",
+      "registration": "EP-MJC",
+      "type": null,
+      "icao24": "733543",
       "tracked_from": null,
       "tracked_to": null,
       "sources": [
